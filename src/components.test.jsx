@@ -18,6 +18,7 @@ describe('ChatPanel', () => {
 describe('VideoPlayer', () => {
   it('renders accessible custom playback controls', () => {
     render(<VideoPlayer video={videos[0]}/>);
+    expect(screen.getByRole('button', { name: /start playback/i })).toBeInTheDocument();
     expect(screen.getByRole('button', { name: /play video/i })).toBeInTheDocument();
     expect(screen.getByRole('slider', { name: /video progress/i })).toBeInTheDocument();
     expect(screen.getByRole('combobox', { name: /playback quality/i })).toHaveValue('1080p');
