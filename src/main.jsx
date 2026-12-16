@@ -223,7 +223,7 @@ function StatCard({ icon, label, value, note }) { return <div className="stat-ca
 
 function NotFound() { return <div className="empty-state not-found"><span>✳</span><h1>That page wandered off.</h1><p>Let's find something good to watch instead.</p><Link to="/" className="primary-button">Back to home <Icon name="arrow" size={16}/></Link></div>; }
 
-function Root() { return <BrowserRouter><QueryClientProvider client={queryClient}><AppShell/></QueryClientProvider></BrowserRouter>; }
+function Root() { return <BrowserRouter basename={import.meta.env.BASE_URL}><QueryClientProvider client={queryClient}><AppShell/></QueryClientProvider></BrowserRouter>; }
 
 const rootElement = document.getElementById('root');
 if (rootElement) createRoot(rootElement).render(<React.StrictMode><Root/></React.StrictMode>);
