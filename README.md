@@ -59,6 +59,7 @@ flowchart TD
 - The source is available on the [`codex/streamvibe-ui` GitHub branch](https://github.com/deepanshuweb70/streamvibe/tree/codex/streamvibe-ui). The project is configured for Vercel and Netlify with `dist` as the build output; connect the repository in either host to publish it.
 - `npm run build` and `npm test` are the local release checks. Responsive layout was checked at 375px, 768px, and 1440px; none of those viewports produced horizontal page overflow.
 - A Lighthouse report and recorded walkthrough are not included yet. Lighthouse could not start Chrome in the current environment, so no performance score is claimed.
+- The five-minute recording outline is in [`DEMO_SCRIPT.md`](./DEMO_SCRIPT.md).
 
 ## Deploy
 
