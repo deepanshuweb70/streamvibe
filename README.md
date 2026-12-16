@@ -56,7 +56,13 @@ flowchart TD
 - The player points to a public sample MP4 and uses one source for each quality label; the selector demonstrates the UI state but does not switch encodes.
 - Video thumbnails are loaded from Unsplash. An internet connection is needed for these remote images, the sample video, and the optional Google font.
 - Upload selection and progress are simulated. The file is not transmitted or stored; only draft metadata is retained in this browser.
-- Deploy to Vercel or Netlify by importing this folder and using `npm run build` with `dist` as the output directory. A public deployment, GitHub repository, Lighthouse report, and recorded walkthrough require the owner's hosting/source-control accounts and a real browser performance run.
+- The source is available on the [`codex/streamvibe-ui` GitHub branch](https://github.com/deepanshuweb70/streamvibe/tree/codex/streamvibe-ui). The project is configured for Vercel and Netlify with `dist` as the build output; connect the repository in either host to publish it.
+- `npm run build` and `npm test` are the local release checks. Responsive layout was checked at 375px, 768px, and 1440px; none of those viewports produced horizontal page overflow.
+- A Lighthouse report and recorded walkthrough are not included yet. Lighthouse could not start Chrome in the current environment, so no performance score is claimed.
+
+## Deploy
+
+This folder includes `vercel.json` and `netlify.toml` for SPA route fallbacks. In Vercel or Netlify, import the GitHub repository and select the `codex/streamvibe-ui` branch. Use `npm run build` as the build command and `dist` as the output directory.
 
 ## Suggested walkthrough
 
