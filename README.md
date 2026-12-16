@@ -56,14 +56,14 @@ flowchart TD
 - The player points to a public sample MP4 and uses one source for each quality label; the selector demonstrates the UI state but does not switch encodes.
 - Video thumbnails are loaded from Unsplash. An internet connection is needed for these remote images, the sample video, and the optional Google font.
 - Upload selection and progress are simulated. The file is not transmitted or stored; only draft metadata is retained in this browser.
-- The source is available on the [`codex/streamvibe-ui` GitHub branch](https://github.com/deepanshuweb70/streamvibe/tree/codex/streamvibe-ui). Vercel and Netlify deployment configuration is included.
+- The source is available on the [`codex/streamvibe-ui` GitHub branch](https://github.com/deepanshuweb70/streamvibe/tree/codex/streamvibe-ui). GitHub Actions builds and publishes this branch to [GitHub Pages](https://deepanshuweb70.github.io/streamvibe/).
 - `npm run build` and `npm test` are the local release checks. Responsive layout was checked at 375px, 768px, and 1440px; none of those viewports produced horizontal page overflow.
 - The Lighthouse mobile run on the production build scored 96 Performance, 96 Accessibility, 93 Best Practices, and 91 SEO. The [report](./LIGHTHOUSE.md) records the run and links to the raw JSON output.
 - The recorded walkthrough is not included yet. Its five-minute recording outline is in [`DEMO_SCRIPT.md`](./DEMO_SCRIPT.md).
 
 ## Deploy
 
-This folder includes `vercel.json` and `netlify.toml` for SPA route fallbacks. Import the GitHub repository into Vercel or Netlify and select the `codex/streamvibe-ui` branch. Use `npm run build` as the build command and `dist` as the output directory.
+GitHub Pages deployment is configured in `.github/workflows/deploy-pages.yml`; it uses `/streamvibe/` for static assets and the router base and creates an SPA fallback page. This folder also includes `vercel.json` and `netlify.toml` for alternate hosts; use `npm run build` and `dist` there.
 
 ## Suggested walkthrough
 
